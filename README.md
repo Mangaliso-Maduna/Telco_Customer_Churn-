@@ -213,8 +213,8 @@ Software Engineer & Data Scientist
 MSc Applied Data Sciences — University of Johannesburg  
 Microsoft Certified: Azure Data Fundamentals (DP-900) · Azure Fundamentals (AZ-900) · Fabric Analytics Engineer (DP-700)
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?logo=github)](https://github.com/YOUR_USERNAME)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin)](https://linkedin.com/in/YOUR_PROFILE)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?logo=github)](https://github.com/Mangaliso-Maduna)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin)](https://linkedin.com/in/mangalisom)
 
 ---
 
